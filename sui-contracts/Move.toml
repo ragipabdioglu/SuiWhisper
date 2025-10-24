@@ -1,0 +1,17 @@
+[package]
+name = "secret_notes"
+edition = "2024.beta"
+license = "MIT"
+authors = ["Secret Notes Team"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+secret_notes = "0x0"
+
+[dev-dependencies]
+# Test dependencies can be added here
+
+[dev-addresses]
+# Development addresses for testing
